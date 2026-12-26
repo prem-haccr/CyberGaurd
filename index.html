@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBERGUARD | Stay Safe Online. Stay Informed.</title>
+  <meta name="description" content="Check website links, understand password strength, and identify suspicious emails — all in one simple place.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/cyberguard-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- Simple 6-Link Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="CYBERGUARD Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">CYBERGUARD</span>
+          <span class="brand-tagline">Stay Safe Online. Stay Informed.</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-nav="home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </a>
+        <a href="pages/url-analyzer.html" class="nav-link" data-nav="website-checker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Website Checker</span>
+        </a>
+        <a href="pages/password-lab.html" class="nav-link" data-nav="password-checker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span>Password Checker</span>
+        </a>
+        <a href="pages/phishing.html" class="nav-link" data-nav="email-checker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Email Checker</span>
+        </a>
+        <a href="pages/safety-tips.html" class="nav-link" data-nav="safety-tips">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>Safety Tips</span>
+        </a>
+        <a href="pages/about.html" class="nav-link" data-nav="about">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>About</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Switch to Night Mode" title="Switch to Night Mode" aria-pressed="false"></button>
+        <button type="button" class="mobile-nav-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="index.html" class="nav-link" data-nav="home">Home</a>
+      <a href="pages/url-analyzer.html" class="nav-link" data-nav="website-checker">Website Checker</a>
+      <a href="pages/password-lab.html" class="nav-link" data-nav="password-checker">Password Checker</a>
+      <a href="pages/phishing.html" class="nav-link" data-nav="email-checker">Email Checker</a>
+      <a href="pages/safety-tips.html" class="nav-link" data-nav="safety-tips">Safety Tips</a>
+      <a href="pages/about.html" class="nav-link" data-nav="about">About</a>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- Hero Section -->
+    <section class="home-hero">
+      <div class="container">
+        <div class="hero-badge">Stay Safe Online. Stay Informed.</div>
+        <h1>Your Safety Starts With One Check.</h1>
+        <p>
+          Check website links, understand password strength, and identify suspicious emails — all in one simple place.
+        </p>
+      </div>
+    </section>
+
+    <!-- Three Large Feature Cards -->
+    <section class="checkers-section" aria-label="Online Safety Checkers">
+      <div class="container">
+        <div class="three-cards-grid">
+          <!-- Card 1 -->
+          <article class="card card-hover feature-card">
+            <div>
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h2>Website Safety Checker</h2>
+              <p>Check a website link for common warning signs.</p>
+            </div>
+            <div>
+              <a href="pages/url-analyzer.html" class="btn btn-primary btn-lg" style="width:100%;">Check Website</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card card-hover feature-card">
+            <div>
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <h2>Password Strength Checker</h2>
+              <p>Find out whether your password is weak, moderate, or strong.</p>
+            </div>
+            <div>
+              <a href="pages/password-lab.html" class="btn btn-primary btn-lg" style="width:100%;">Check Password</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card card-hover feature-card">
+            <div>
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <h2>Email Safety Checker</h2>
+              <p>Check an email or message for suspicious signs.</p>
+            </div>
+            <div>
+              <a href="pages/phishing.html" class="btn btn-primary btn-lg" style="width:100%;">Check Email</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Basic Online Safety Tips -->
+    <section class="section-band section-band-white" aria-label="Basic Online Safety Tips">
+      <div class="container">
+        <div class="section-head">
+          <h2>Everyday Online Safety Tips</h2>
+          <p>Simple habits that protect your accounts, money, and personal details.</p>
+        </div>
+
+        <div class="tips-grid">
+          <article class="card tip-card">
+            <h3>Pause Before Clicking Links</h3>
+            <p>Scammers often create lookalike website addresses or rush you with urgent deadlines. Check the web address carefully before entering any details.</p>
+          </article>
+          <article class="card tip-card">
+            <h3>Never Share One-Time Passcodes (OTPs)</h3>
+            <p>Banks and support teams will never call or text asking for your 6-digit verification code. Sharing an OTP lets someone else enter your account.</p>
+          </article>
+          <article class="card tip-card">
+            <h3>Use Unique, Longer Passwords</h3>
+            <p>A 12–16 character password or four random words is much harder to guess than short passwords or birthdays, and never reuse the same password twice.</p>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:2rem;">
+          <a href="pages/safety-tips.html" class="btn btn-secondary">Read All Safety Tips</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How CYBERGUARD Works -->
+    <section class="section-band" aria-label="How CYBERGUARD Works">
+      <div class="container">
+        <div class="section-head">
+          <h2>How CYBERGUARD Works</h2>
+          <p>Clear guidance in seconds — completely private inside your browser.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="card step-card">
+            <span class="step-number">1</span>
+            <h3>Choose a Checker</h3>
+            <p class="text-secondary">Pick whether you want to check a website link, a password, or an email message.</p>
+          </div>
+          <div class="card step-card">
+            <span class="step-number">2</span>
+            <h3>Checked Privately</h3>
+            <p class="text-secondary">Everything is checked right inside your web browser. Nothing is uploaded, opened, or saved.</p>
+          </div>
+          <div class="card step-card">
+            <span class="step-number">3</span>
+            <h3>Clear Plain-English Result</h3>
+            <p class="text-secondary">See easy-to-read warning signs and practical next steps without confusing jargon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Friendly Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">CYBERGUARD</span>
+              <span class="brand-tagline">Stay Safe Online. Stay Informed.</span>
+            </span>
+          </a>
+          <p class="text-secondary" style="font-size:0.9rem; margin-top:0.75rem; max-width:320px;">
+            A simple, privacy-friendly safety tool designed to help everyday internet users spot common online risks.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Quick Links</div>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/url-analyzer.html">Website Checker</a></li>
+            <li><a href="pages/password-lab.html">Password Checker</a></li>
+            <li><a href="pages/phishing.html">Email Checker</a></li>
+            <li><a href="pages/safety-tips.html">Safety Tips</a></li>
+            <li><a href="pages/about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Your Privacy</div>
+          <p class="text-secondary" style="font-size:0.88rem; line-height:1.6;">
+            All checks happen locally on your device. CYBERGUARD never sends your links, passwords, or emails to external servers and never stores sensitive information.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CYBERGUARD. Educational online safety helper.</span>
+        <span>Checks are helpful estimates, not absolute guarantees.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
